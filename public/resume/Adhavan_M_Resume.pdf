@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2028 >>
+stream
+BT /F2 22 Tf 1 0 0 1 54 742 Tm (Adhavan M) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 720 Tm (Associate Software Engineer  |  Quality Engineering  |  Accenture) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54 703 Tm (adhavan0908@gmail.com  |  linkedin.com/in/adhavan24  |  github.com/Adhavan2424) Tj ET
+BT /F1 8.2 Tf 1 0 0 1 54 684 Tm ([PLACEHOLDER RESUME - Replace public/resume/Adhavan_M_Resume.pdf with your official resume PDF]) Tj ET
+0.75 w 0.78 0.8 0.85 RG 54 672 m 558 672 l S 0 0 0 rg
+BT /F2 11.5 Tf 1 0 0 1 54 646 Tm (EXPERIENCE) Tj ET
+BT /F2 10 Tf 1 0 0 1 54 628 Tm (Associate Software Engineer - Accenture \(Quality Engineering\)) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 613 Tm (June 2026 - Present) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 597 Tm (- Manual testing, functional testing, test case design, and test execution using qTest and Jira.) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 562 Tm (EDUCATION) Tj ET
+BT /F2 10 Tf 1 0 0 1 54 544 Tm (M.Sc. Electronics - St. Joseph's College \(Autonomous\), Tiruchirappalli) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 529 Tm (2023 - 2025  |  CGPA: 8.00) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 494 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 476 Tm (Core Testing: Manual Testing, Functional Testing, Automation Testing, Test Case Design, Test Execution) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 460 Tm (Tools: qTest, Jira) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 444 Tm (Foundations & Embedded: SQL \(Basics\), Python \(Basics\), Embedded C) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 428 Tm (Learning Interests: Building AI Agents, Turing Testing) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 393 Tm (PROJECTS) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 375 Tm (- Gesture Control System using ESP32-CAM) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 359 Tm (- Wireless Power Transfer) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 324 Tm (ACHIEVEMENTS) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 306 Tm (Accenture Bright Beginners Award - FY'26 Q4 \(Individual Category\)) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 271 Tm (INTERNSHIP) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 54 253 Tm (Vasantha Advanced Systems - STM32 embedded development and testing) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2475
+%%EOF
